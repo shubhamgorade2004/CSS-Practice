@@ -1,3 +1,42 @@
 h1 {
+    color: yellow;
+}
+
+p {
+    color: skyblue;
+}
+
+button {
+    color: brown;
+    background-color: rgb(198, 238, 198);
+}
+
+body{
+    background-color: rgb(65, 64, 64);
+}
+
+/* rgb range 0-255, hex 00-ff */
+h2 {
+    color: rgb(255,0,0);
+}
+
+h3 {
+    color: #00ff00;
+}
+
+/* selectors universal eg *{}
+    element eg h1{}
+    id  eg #myid{}
+    class eg .myClass {}
+*/
+#101{
+    color: rgb(108, 70, 108);
+}
+
+#panu{
     color: orange;
+}
+
+.one{
+    color: grey;
 }
